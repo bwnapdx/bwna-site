@@ -9,6 +9,9 @@ ticketUrl: "https://us06web.zoom.us/j/86798571365?pwd=ufBoaDGhieyCI3bammVMhbbqzG
 ticketLabel: "Join on Zoom"
 scope: "bwna"
 recurring: false
+attachments:
+  - label: "Agenda"
+    file: "/documents/agendas/2026-12-14-general-meeting-agenda.pdf"
 summary: "December general meeting, with a 15-minute Open Floor for residents and an update on Beaumont Crossing. In person and on Zoom."
 ---
 
@@ -18,12 +21,11 @@ This meeting includes a 15-minute **Open Floor** segment. Residents can speak fo
 
 Also on the agenda:
 
-- An update on the public plaza
-- A BWNA-sponsored special meeting presentation for 2027 on the Inner Eastside Zoning Project
-- Other BWNA-sponsored events for 2027
-- Monthly meeting speakers for 2027
-- Ongoing traffic calming concerns
-- Incidents of neighborhood crime
-- Continued enhancement of the BWNA website
+- A report from the Northeast Coalition of Neighborhoods (NECN).
+- A planned special meeting on the Inner Eastside Zoning Project, speaker to be announced.
+- Ideas for speakers at 2027 monthly meetings.
+- A report on Beaumont Crossing and the public plaza.
+- A transportation report, including an update on the pedestrian crosswalk flags.
+- Reports from the Friends of Wilshire Park, Crime & Safety, Communication, Newsletter, Events, Land Use, and New Neighbor Welcoming committees.
 
 The meeting is held in person and broadcast via Zoom. All meetings are open to the public. Please come join your neighbors.
