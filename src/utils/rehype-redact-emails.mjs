@@ -12,6 +12,8 @@
 //   [John Sandie](mailto:...) keeps its text and now goes to info@.
 // - Outside organizations' public addresses (city offices, schools,
 //   businesses, nonprofits) are kept.
+// - Shared mailboxes readers should write to (KEEP) are kept, even at a
+//   personal mail provider.
 // - Personal addresses show as "[email removed]": anything at a personal
 //   mail provider (PERSONAL_DOMAINS), the old bwna.org/bwna.us domains, and
 //   the individuals in REMOVE. A mailto link around a name becomes the plain
@@ -66,6 +68,12 @@ export const PERSONAL_DOMAINS = new Set([
   'bwna.org', 'bwna.us',
 ]);
 
+// Shared mailboxes at a personal mail provider that readers are meant to
+// write to, such as a newsletter column's submissions address. Shown as is.
+export const KEEP = new Set([
+  'wilshireunleashed@gmail.com', // Wilshire Unleashed column (David Friedman)
+]);
+
 // Individuals whose own address happens to be at an organization's domain.
 export const REMOVE = new Set([
   'hblischk@ch2m.com', // 2001 BWNA board member's work address
@@ -81,6 +89,7 @@ export function rewriteEmail(address) {
   const a = address.toLowerCase().replace(/ /g, '');
   if (a.endsWith('@bwnapdx.org')) return address;
   if (BWNA_PEOPLE.has(a)) return BWNA_PEOPLE.get(a);
+  if (KEEP.has(a)) return address;
   if (REMOVE.has(a) || PERSONAL_DOMAINS.has(a.split('@')[1])) return null;
   return address; // an outside organization's public address
 }
